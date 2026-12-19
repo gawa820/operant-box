@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: "Operant Box Experimental Apparatus Software"
+type: software
+authors:
+  - family-names: "Ogawa"
+    given-names: "Taihei"
+  - family-names: "QColab25"
+    website: "https://github.com/QColab25"
+repository-code: "https://github.com/gawa820/operant-box"
