@@ -1,0 +1,6 @@
+# Experiment logs (may contain local user paths)
+nosepoke_log*.csv
+
+# Python cache
+__pycache__/
+*.pyc
